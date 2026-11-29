@@ -48,12 +48,12 @@ x install pvetui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 5 | 1 | 2 | 0 | 10 |
-| last60d | 2026-09-29 | 2 | 10 | 1 | 4 | 3 | 24 |
-| 90d | 2026-08-30 | 2 | 12 | 1 | 9 | 3 | 26 |
-| last180d | 2026-06-01 | 5 | 24 | 1 | 9 | 3 | 59 |
-| 360d | 2025-12-03 | 20 | 71 | 1 | 18 | 4 | 421 |
-| last720d | 2024-12-08 | 48 | 108 | 1 | 30 | 4 | 1292 |
+| 30d | 2026-10-30 | 1 | 5 | 1 | 2 | 0 | 6 |
+| last60d | 2026-09-30 | 2 | 10 | 1 | 4 | 3 | 15 |
+| 90d | 2026-08-31 | 2 | 12 | 1 | 9 | 3 | 26 |
+| last180d | 2026-06-02 | 5 | 24 | 1 | 9 | 3 | 51 |
+| 360d | 2025-12-04 | 20 | 71 | 1 | 18 | 4 | 359 |
+| last720d | 2024-12-09 | 48 | 108 | 1 | 30 | 4 | 1292 |
 
 ## Release 资产
 
@@ -85,12 +85,12 @@ x install pvetui
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/pvetui) 上共有 **8** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/pvetui) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `1.4.4` | ⚠️ outdated |
+| Homebrew | `1.4.5` | ✅ latest |
+| Nix unstable | `1.4.5` | ✅ latest |
 | openSUSE Tumbleweed | `1.4.3` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -102,4 +102,4 @@ pvetui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:46:14Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T09:13:19Z._

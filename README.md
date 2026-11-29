@@ -48,12 +48,12 @@ Total: **76,941** lines of code across **363** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 5 | 1 | 2 | 0 | 10 |
-| last60d | 2026-09-29 | 2 | 10 | 1 | 4 | 3 | 24 |
-| 90d | 2026-08-30 | 2 | 12 | 1 | 9 | 3 | 26 |
-| last180d | 2026-06-01 | 5 | 24 | 1 | 9 | 3 | 59 |
-| 360d | 2025-12-03 | 20 | 71 | 1 | 18 | 4 | 421 |
-| last720d | 2024-12-08 | 48 | 108 | 1 | 30 | 4 | 1292 |
+| 30d | 2026-10-30 | 1 | 5 | 1 | 2 | 0 | 6 |
+| last60d | 2026-09-30 | 2 | 10 | 1 | 4 | 3 | 15 |
+| 90d | 2026-08-31 | 2 | 12 | 1 | 9 | 3 | 26 |
+| last180d | 2026-06-02 | 5 | 24 | 1 | 9 | 3 | 51 |
+| 360d | 2025-12-04 | 20 | 71 | 1 | 18 | 4 | 359 |
+| last720d | 2024-12-09 | 48 | 108 | 1 | 30 | 4 | 1292 |
 
 ## Release assets
 
@@ -85,12 +85,12 @@ Total: **76,941** lines of code across **363** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **8** distros on [repology.org](https://repology.org/project/pvetui). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+Reported by **8** distros on [repology.org](https://repology.org/project/pvetui). **4** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `1.4.4` | ⚠️ outdated |
+| Homebrew | `1.4.5` | ✅ latest |
+| Nix unstable | `1.4.5` | ✅ latest |
 | openSUSE Tumbleweed | `1.4.3` | ⚠️ outdated |
 
 ## Improve this data
@@ -102,4 +102,4 @@ Install metadata for pvetui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:46:13Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:13:18Z._
