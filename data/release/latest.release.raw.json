@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2014,
       "digest": "sha256:c5cc0e1edea8ef9c9e125e423534c880262606bc828611b5e193613ee5ea70cb",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-13T02:48:24Z",
       "updated_at": "2026-12-13T02:48:24Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/checksums_1.4.6.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 18664027,
       "digest": "sha256:20df10670f4dd5d2608fa5dcb6adbd9bed419c2e0e58c80c7a6cd66cefb89171",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T02:48:15Z",
       "updated_at": "2026-12-13T02:48:16Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17333997,
       "digest": "sha256:22201e1519fc9f6b216cc1e8f7d1ce810ee831fd8e6cad70deaa8ba5cca27b53",
-      "download_count": 18,
+      "download_count": 36,
       "created_at": "2026-12-13T02:48:15Z",
       "updated_at": "2026-12-13T02:48:16Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 36389858,
       "digest": "sha256:b4df7b949b6e0ea2df1ab8bc96a9f9043fb442e0aa7417ea569a43a46c39c388",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-13T02:48:19Z",
       "updated_at": "2026-12-13T02:48:22Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 37492905,
       "digest": "sha256:be907f7fad52511576ca979c9ff1765d5366b2338f0c3a28b3946b0e07101248",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T02:48:23Z",
       "updated_at": "2026-12-13T02:48:24Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 18212860,
       "digest": "sha256:ce7f49a4d159541d74ffd6a62e826a63b88dc155cec2fa817b0f54e083208687",
-      "download_count": 20,
+      "download_count": 55,
       "created_at": "2026-12-13T02:48:13Z",
       "updated_at": "2026-12-13T02:48:14Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 16483676,
       "digest": "sha256:b630d22440fc195d1b7350290d6b4833c8a332371877acb1d5100a20dd5dbc6b",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-13T02:48:13Z",
       "updated_at": "2026-12-13T02:48:14Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 6591109,
       "digest": "sha256:ec439af00aef39df881054788f1418ea41bea0e903ce3e9341cd52f2b772c02f",
-      "download_count": 20,
+      "download_count": 29,
       "created_at": "2026-12-13T02:48:17Z",
       "updated_at": "2026-12-13T02:48:17Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_source.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 18695189,
       "digest": "sha256:4bd9219aa7ea9eacab6370bdbd6ee58802b8c1afbdad6daf258eab30a81f76cf",
-      "download_count": 10,
+      "download_count": 30,
       "created_at": "2026-12-13T02:48:17Z",
       "updated_at": "2026-12-13T02:48:18Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_windows_amd64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 16633200,
       "digest": "sha256:1653db67ff07e64098f35385094e87a4e966738335750c7e5d5b2d097250ca91",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T02:48:15Z",
       "updated_at": "2026-12-13T02:48:16Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_windows_arm64.zip"
@@ -867,5 +867,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/devnullvoid/pvetui/tarball/v1.4.6",
   "zipball_url": "https://api.github.com/repos/devnullvoid/pvetui/zipball/v1.4.6",
-  "body": "## 🚀 Release v1.4.6\n\n- **Node overview**: Compare CPU utilization, free RAM, and VM/LXC counts with `pvetui nodes overview`, sortable by RAM, CPU, or guest count.\n\n- **CLI output**: Report command errors once and preserve literal angle brackets and ampersands in JSON output.\n\n- **Community Scripts profile defaults**: Edit per-profile network, guest SSH, and storage settings from Connection Profiles when the plugin is enabled, then reuse them for new LXC installs in the CLI and TUI. Interactive installs using profile defaults can still prompt for storage.\n\n- **Community Script stack services**: Use an unattended, unprivileged LXC installer such as Alpine or Docker when the Community Scripts plugin is enabled. Set supported installer options with `script_vars` and opt into existing node defaults with `script_host_defaults`. The guest joins the stack only after the installer succeeds and pvetui verifies its identity.\n- **Unattended Community Scripts CLI**: LXC installs use upstream generated mode with `--yes`; add `--host-defaults` to read an existing node defaults file. Interactive installs remain available without `--yes`.\n\n- **Native LXC stack templates**: Declare a Proxmox template with per-service `template:`, alongside or instead of OCI images. Plans identify missing catalog archives, and deployment downloads an exact match before creating the guest.\n\n- **OCI stack networking**: Set a VLAN tag, static IPv4 CIDR, and gateway per service. Plans show the requested interface and block changes to existing guest networking.\n\n### Added\n\n- **OCI LXC retained-data restore**: Use `stacks restore` to preview or restore a journaled mount to a stopped replacement LXC without allocating a new data disk.\n\n- **LXC stack teardown**: `stacks down` previews disk removal. Add `--yes` to gracefully stop and remove root-only guests, `--delete-volumes` to also destroy declared data volumes, or `--retain-on <vmid>` to preserve data with an automatically created journal. Direct removal supports LVM-thin and raw NFS volumes; retention requires LVM-thin. Use `--journal` to override its path. Staged retention and deletion remain available.\n\n- **OCI LXC replacement trials**: Stage a same-node candidate and move one managed LVM-thin data mount without deleting either guest. Return the mount with `stacks rollback` or explicitly promote a verified stopped candidate with `stacks promote`.\n\n- **OCI LXC stacks**: Preview a stack YAML file with `stacks plan`, or use `stacks up --yes` to pull images, create unprivileged LXCs, and start services on one Proxmox node. Use `stacks ls [stack]` to discover visible stacks or list containers in a named stack, `stacks status` to inspect declared services, and `stacks stop --yes` to shut them down without deleting them. Reruns can resume stopped guests without replacing them.\n\n- **CLI LXC creation**: Allocate managed data mounts and override runtime environment variables or the entrypoint when creating a container. Runtime overrides are applied after template import and before optional startup.\n\n"
+  "body": "## 🚀 Release v1.4.6\n\n- **Node overview**: Compare CPU utilization, free RAM, and VM/LXC counts with `pvetui nodes overview`, sortable by RAM, CPU, or guest count.\n\n- **CLI output**: Report command errors once and preserve literal angle brackets and ampersands in JSON output.\n\n- **Community Scripts profile defaults**: Edit per-profile network, guest SSH, and storage settings from Connection Profiles when the plugin is enabled, then reuse them for new LXC installs in the CLI and TUI. Interactive installs using profile defaults can still prompt for storage.\n\n- **Community Script stack services**: Use an unattended, unprivileged LXC installer such as Alpine or Docker when the Community Scripts plugin is enabled. Set supported installer options with `script_vars` and opt into existing node defaults with `script_host_defaults`. The guest joins the stack only after the installer succeeds and pvetui verifies its identity.\n- **Unattended Community Scripts CLI**: LXC installs use upstream generated mode with `--yes`; add `--host-defaults` to read an existing node defaults file. Interactive installs remain available without `--yes`.\n\n- **Native LXC stack templates**: Declare a Proxmox template with per-service `template:`, alongside or instead of OCI images. Plans identify missing catalog archives, and deployment downloads an exact match before creating the guest.\n\n- **OCI stack networking**: Set a VLAN tag, static IPv4 CIDR, and gateway per service. Plans show the requested interface and block changes to existing guest networking.\n\n### Added\n\n- **OCI LXC retained-data restore**: Use `stacks restore` to preview or restore a journaled mount to a stopped replacement LXC without allocating a new data disk.\n\n- **LXC stack teardown**: `stacks down` previews disk removal. Add `--yes` to gracefully stop and remove root-only guests, `--delete-volumes` to also destroy declared data volumes, or `--retain-on <vmid>` to preserve data with an automatically created journal. Direct removal supports LVM-thin and raw NFS volumes; retention requires LVM-thin. Use `--journal` to override its path. Staged retention and deletion remain available.\n\n- **OCI LXC replacement trials**: Stage a same-node candidate and move one managed LVM-thin data mount without deleting either guest. Return the mount with `stacks rollback` or explicitly promote a verified stopped candidate with `stacks promote`.\n\n- **OCI LXC stacks**: Preview a stack YAML file with `stacks plan`, or use `stacks up --yes` to pull images, create unprivileged LXCs, and start services on one Proxmox node. Use `stacks ls [stack]` to discover visible stacks or list containers in a named stack, `stacks status` to inspect declared services, and `stacks stop --yes` to shut them down without deleting them. Reruns can resume stopped guests without replacing them.\n\n- **CLI LXC creation**: Allocate managed data mounts and override runtime environment variables or the entrypoint when creating a container. Runtime overrides are applied after template import and before optional startup.\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/devnullvoid/pvetui/releases/480034442/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
