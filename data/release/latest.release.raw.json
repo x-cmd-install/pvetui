@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2014,
       "digest": "sha256:c5cc0e1edea8ef9c9e125e423534c880262606bc828611b5e193613ee5ea70cb",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-13T02:48:24Z",
       "updated_at": "2026-12-13T02:48:24Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/checksums_1.4.6.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17333997,
       "digest": "sha256:22201e1519fc9f6b216cc1e8f7d1ce810ee831fd8e6cad70deaa8ba5cca27b53",
-      "download_count": 61,
+      "download_count": 67,
       "created_at": "2026-12-13T02:48:15Z",
       "updated_at": "2026-12-13T02:48:16Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 36389858,
       "digest": "sha256:b4df7b949b6e0ea2df1ab8bc96a9f9043fb442e0aa7417ea569a43a46c39c388",
-      "download_count": 11,
+      "download_count": 18,
       "created_at": "2026-12-13T02:48:19Z",
       "updated_at": "2026-12-13T02:48:22Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 37492905,
       "digest": "sha256:be907f7fad52511576ca979c9ff1765d5366b2338f0c3a28b3946b0e07101248",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-13T02:48:23Z",
       "updated_at": "2026-12-13T02:48:24Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 18212860,
       "digest": "sha256:ce7f49a4d159541d74ffd6a62e826a63b88dc155cec2fa817b0f54e083208687",
-      "download_count": 89,
+      "download_count": 101,
       "created_at": "2026-12-13T02:48:13Z",
       "updated_at": "2026-12-13T02:48:14Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 32938172,
       "digest": "sha256:38dc910edce1badcab6a4aff872b03a621ee31402ac8b9a41453f2da84c18587",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-13T02:48:18Z",
       "updated_at": "2026-12-13T02:48:21Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 16483676,
       "digest": "sha256:b630d22440fc195d1b7350290d6b4833c8a332371877acb1d5100a20dd5dbc6b",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-13T02:48:13Z",
       "updated_at": "2026-12-13T02:48:14Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 6591109,
       "digest": "sha256:ec439af00aef39df881054788f1418ea41bea0e903ce3e9341cd52f2b772c02f",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-12-13T02:48:17Z",
       "updated_at": "2026-12-13T02:48:17Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_source.tar.gz"
