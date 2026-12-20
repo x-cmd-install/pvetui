@@ -14,11 +14,11 @@ x install pvetui
 
 ## 代码洞察
 
-合计: **82,399** 行代码（覆盖前 5 种语言、共 **407** 个文件）。
+合计: **82,687** 行代码（覆盖前 5 种语言、共 **412** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 60,237 | 6,215 | 10,916 | 288 |
+| Go | 60,525 | 6,192 | 10,887 | 293 |
 | JavaScript | 13,549 | 3,048 | 2,549 | 59 |
 | Svg | 2,363 | 24 | 25 | 24 |
 | Sh | 2,057 | 246 | 431 | 17 |
@@ -32,8 +32,8 @@ x install pvetui
 
 ## 发布
 
-- **最新版本**: `v1.4.6` (2026-12-13)
-- **最近提交**: 2026-12-13
+- **最新版本**: `v1.4.7` (2026-12-20)
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 23 个
 
 ## 流行度
@@ -42,46 +42,46 @@ x install pvetui
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 112 · **开放 PR**: 4 · **已关闭 issue**: 30 · **开放 issue**: 4 · **提交数**: 1323
+- **发布数**: 50 · **已合并 PR**: 115 · **开放 PR**: 0 · **已关闭 issue**: 32 · **开放 issue**: 2 · **提交数**: 1335
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 4 | 4 | 0 | 0 | 31 |
-| last60d | 2026-10-20 | 2 | 10 | 4 | 3 | 0 | 45 |
-| 90d | 2026-09-20 | 3 | 14 | 4 | 4 | 3 | 55 |
-| last180d | 2026-06-22 | 5 | 24 | 4 | 9 | 3 | 79 |
-| 360d | 2025-12-24 | 19 | 64 | 4 | 16 | 4 | 367 |
-| last720d | 2024-12-29 | 49 | 112 | 4 | 30 | 4 | 1323 |
+| 30d | 2026-11-20 | 2 | 7 | 0 | 0 | 0 | 39 |
+| last60d | 2026-10-21 | 3 | 13 | 0 | 3 | 0 | 51 |
+| 90d | 2026-09-21 | 4 | 17 | 0 | 5 | 2 | 65 |
+| last180d | 2026-06-23 | 6 | 27 | 0 | 10 | 2 | 87 |
+| 360d | 2025-12-25 | 20 | 67 | 0 | 18 | 2 | 371 |
+| last720d | 2024-12-30 | 50 | 115 | 0 | 32 | 2 | 1335 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums_1.4.6.txt](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/checksums_1.4.6.txt) | 2.0 KiB | `other` |
-| [checksums_1.4.6.txt.sig](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/checksums_1.4.6.txt.sig) | 119 B | `other` |
-| [pvetui_1.4.6_darwin_amd64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_amd64.tar.gz) | 17.8 MiB | `native/darwin/x64` |
-| [pvetui_1.4.6_darwin_arm64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_arm64.tar.gz) | 16.5 MiB | `native/darwin/arm64` |
-| [pvetui_1.4.6_linux_386.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_386.deb) | 32.7 MiB | `other` |
-| [pvetui_1.4.6_linux_386.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_386.rpm) | 33.6 MiB | `other` |
-| [pvetui_1.4.6_linux_386.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_386.tar.gz) | 16.4 MiB | `native/unknown` |
-| [pvetui_1.4.6_linux_amd64.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.deb) | 34.7 MiB | `native/linux/x64` |
-| [pvetui_1.4.6_linux_amd64.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.rpm) | 35.8 MiB | `native/linux/x64` |
-| [pvetui_1.4.6_linux_amd64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.tar.gz) | 17.4 MiB | `native/linux/x64` |
-| [pvetui_1.4.6_linux_arm64.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.deb) | 31.4 MiB | `native/linux/arm64` |
-| [pvetui_1.4.6_linux_arm64.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.rpm) | 32.3 MiB | `native/linux/arm64` |
-| [pvetui_1.4.6_linux_arm64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_arm64.tar.gz) | 15.7 MiB | `native/linux/arm64` |
-| [pvetui_1.4.6_linux_armv6.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv6.deb) | 32.7 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_linux_armv6.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv6.rpm) | 33.6 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_linux_armv6.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv6.tar.gz) | 16.4 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_linux_armv7.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv7.deb) | 32.7 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_linux_armv7.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv7.rpm) | 33.6 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_linux_armv7.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_armv7.tar.gz) | 16.3 MiB | `native/linux/arm` |
-| [pvetui_1.4.6_source.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_source.tar.gz) | 6.3 MiB | `native/unknown` |
-| [pvetui_1.4.6_windows_386.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_windows_386.zip) | 17.1 MiB | `native/win/x64` |
-| [pvetui_1.4.6_windows_amd64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_windows_amd64.zip) | 17.8 MiB | `native/win/x64` |
-| [pvetui_1.4.6_windows_arm64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_windows_arm64.zip) | 15.9 MiB | `native/win/arm64` |
+| [checksums_1.4.7.txt](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/checksums_1.4.7.txt) | 2.0 KiB | `other` |
+| [checksums_1.4.7.txt.sig](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/checksums_1.4.7.txt.sig) | 119 B | `other` |
+| [pvetui_1.4.7_darwin_amd64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_darwin_amd64.tar.gz) | 17.8 MiB | `native/darwin/x64` |
+| [pvetui_1.4.7_darwin_arm64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_darwin_arm64.tar.gz) | 16.6 MiB | `native/darwin/arm64` |
+| [pvetui_1.4.7_linux_386.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_386.deb) | 32.7 MiB | `other` |
+| [pvetui_1.4.7_linux_386.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_386.rpm) | 33.7 MiB | `other` |
+| [pvetui_1.4.7_linux_386.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_386.tar.gz) | 16.4 MiB | `native/unknown` |
+| [pvetui_1.4.7_linux_amd64.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.deb) | 34.8 MiB | `native/linux/x64` |
+| [pvetui_1.4.7_linux_amd64.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.rpm) | 35.8 MiB | `native/linux/x64` |
+| [pvetui_1.4.7_linux_amd64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.tar.gz) | 17.4 MiB | `native/linux/x64` |
+| [pvetui_1.4.7_linux_arm64.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_arm64.deb) | 31.5 MiB | `native/linux/arm64` |
+| [pvetui_1.4.7_linux_arm64.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_arm64.rpm) | 32.4 MiB | `native/linux/arm64` |
+| [pvetui_1.4.7_linux_arm64.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_arm64.tar.gz) | 15.7 MiB | `native/linux/arm64` |
+| [pvetui_1.4.7_linux_armv6.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv6.deb) | 32.8 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_linux_armv6.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv6.rpm) | 33.7 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_linux_armv6.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv6.tar.gz) | 16.4 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_linux_armv7.deb](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv7.deb) | 32.7 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_linux_armv7.rpm](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv7.rpm) | 33.6 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_linux_armv7.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_armv7.tar.gz) | 16.4 MiB | `native/linux/arm` |
+| [pvetui_1.4.7_source.tar.gz](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_source.tar.gz) | 6.3 MiB | `native/unknown` |
+| [pvetui_1.4.7_windows_386.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_386.zip) | 17.2 MiB | `native/win/x64` |
+| [pvetui_1.4.7_windows_amd64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_amd64.zip) | 17.9 MiB | `native/win/x64` |
+| [pvetui_1.4.7_windows_arm64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_arm64.zip) | 15.9 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ pvetui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:10:08Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:43:43Z._
