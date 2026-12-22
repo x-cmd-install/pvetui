@@ -38,22 +38,22 @@ Total: **82,687** lines of code across **412** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 776 · **Forks**: 23 · **Open issues**: 34 · **Contributors**: 8
+- **Stars**: 777 · **Forks**: 23 · **Open issues**: 34 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 115 · **Open PRs**: 0 · **Closed issues**: 32 · **Open issues**: 2 · **Commits**: 1335
+- **Releases**: 50 · **Merged PRs**: 115 · **Open PRs**: 1 · **Closed issues**: 32 · **Open issues**: 2 · **Commits**: 1335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 7 | 0 | 0 | 0 | 39 |
-| last60d | 2026-10-22 | 3 | 13 | 0 | 3 | 0 | 51 |
-| 90d | 2026-09-22 | 4 | 17 | 0 | 5 | 2 | 65 |
-| last180d | 2026-06-24 | 6 | 27 | 0 | 10 | 2 | 87 |
-| 360d | 2025-12-26 | 20 | 67 | 0 | 18 | 2 | 371 |
-| last720d | 2024-12-31 | 50 | 115 | 0 | 32 | 2 | 1335 |
+| 30d | 2026-11-22 | 2 | 7 | 1 | 0 | 0 | 39 |
+| last60d | 2026-10-23 | 3 | 13 | 1 | 3 | 0 | 51 |
+| 90d | 2026-09-23 | 4 | 17 | 1 | 5 | 2 | 65 |
+| last180d | 2026-06-25 | 6 | 27 | 1 | 10 | 2 | 87 |
+| 360d | 2025-12-27 | 20 | 67 | 1 | 18 | 2 | 371 |
+| last720d | 2025-01-01 | 50 | 115 | 1 | 32 | 2 | 1335 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for pvetui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:33:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:56:36Z._
