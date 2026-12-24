@@ -48,12 +48,12 @@ Total: **82,687** lines of code across **412** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 6 | 2 | 0 | 0 | 39 |
-| last60d | 2026-10-24 | 3 | 13 | 2 | 3 | 0 | 51 |
-| 90d | 2026-09-24 | 4 | 17 | 2 | 5 | 2 | 65 |
-| last180d | 2026-06-26 | 6 | 27 | 2 | 10 | 2 | 87 |
-| 360d | 2025-12-28 | 20 | 67 | 2 | 18 | 2 | 371 |
-| last720d | 2025-01-02 | 50 | 115 | 2 | 32 | 2 | 1335 |
+| 30d | 2026-11-24 | 2 | 6 | 2 | 0 | 0 | 39 |
+| last60d | 2026-10-25 | 3 | 13 | 2 | 2 | 0 | 51 |
+| 90d | 2026-09-25 | 4 | 17 | 2 | 5 | 2 | 65 |
+| last180d | 2026-06-27 | 6 | 27 | 2 | 10 | 2 | 87 |
+| 360d | 2025-12-29 | 20 | 66 | 2 | 18 | 2 | 371 |
+| last720d | 2025-01-03 | 50 | 115 | 2 | 32 | 2 | 1335 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for pvetui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:47:38Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:49Z._
