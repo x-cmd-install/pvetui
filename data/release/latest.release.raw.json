@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2014,
       "digest": "sha256:b5b570d6be33db2db19a81d69d8648ef74e93a8e39e57808da165375789f5024",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-20T03:53:26Z",
       "updated_at": "2026-12-20T03:53:26Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/checksums_1.4.7.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:812912e0669bc1f52a423ccea27c8d98660f429b4d7517f7f707d492b682d724",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-20T03:53:26Z",
       "updated_at": "2026-12-20T03:53:27Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/checksums_1.4.7.txt.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17373549,
       "digest": "sha256:04c6da45339e70ac4c86588e7f09ad788e51fda1b10aacabc9fb09b6967a9e63",
-      "download_count": 80,
+      "download_count": 84,
       "created_at": "2026-12-20T03:53:19Z",
       "updated_at": "2026-12-20T03:53:21Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_darwin_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 18244657,
       "digest": "sha256:a84fed2736b69c03dde918b6b158ec64793af5cc89921eef9f08d07445d254dd",
-      "download_count": 155,
+      "download_count": 163,
       "created_at": "2026-12-20T03:53:17Z",
       "updated_at": "2026-12-20T03:53:19Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.tar.gz"
