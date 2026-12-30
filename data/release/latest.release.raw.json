@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17373549,
       "digest": "sha256:04c6da45339e70ac4c86588e7f09ad788e51fda1b10aacabc9fb09b6967a9e63",
-      "download_count": 97,
+      "download_count": 100,
       "created_at": "2026-12-20T03:53:19Z",
       "updated_at": "2026-12-20T03:53:21Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_darwin_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 36445862,
       "digest": "sha256:a5ef4eb2b0358fdf3e191ada050795aa928a3188830b72f63439c0a520cd31dd",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-20T03:53:22Z",
       "updated_at": "2026-12-20T03:53:24Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 18244657,
       "digest": "sha256:a84fed2736b69c03dde918b6b158ec64793af5cc89921eef9f08d07445d254dd",
-      "download_count": 184,
+      "download_count": 191,
       "created_at": "2026-12-20T03:53:17Z",
       "updated_at": "2026-12-20T03:53:19Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 16514482,
       "digest": "sha256:6e878c21771ecf555e4bd5a2f1615ac28fba2b7236b9b81c971a57e1e4d7d581",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-20T03:53:15Z",
       "updated_at": "2026-12-20T03:53:16Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 6595949,
       "digest": "sha256:97328b453f1d33aa3ee052373743028f5c263e32293560b1fbd4bea5e71fdb63",
-      "download_count": 40,
+      "download_count": 44,
       "created_at": "2026-12-20T03:53:19Z",
       "updated_at": "2026-12-20T03:53:20Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_source.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 18736416,
       "digest": "sha256:39a12e1a10e9c7af4eb59d28d4fd1846b444c7f825bd9375f5aea56495edeac3",
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2026-12-20T03:53:17Z",
       "updated_at": "2026-12-20T03:53:19Z",
       "browser_download_url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_amd64.zip"
