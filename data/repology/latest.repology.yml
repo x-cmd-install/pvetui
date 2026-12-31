@@ -1,28 +1,4 @@
 - repo: aur
-  srcname: pvetui
-  binname: pvetui
-  visiblename: pvetui
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  summary: A terminal user interface (TUI) for Proxmox VE
-  maintainers:
-    - barbuk@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: pvetui-bin
-  binname: pvetui-bin
-  visiblename: pvetui-bin
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  summary: A terminal user interface (TUI) for Proxmox VE
-  maintainers:
-    - devnullvoid@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: pvetui-git
   binname: pvetui-git
   visiblename: pvetui-git
@@ -34,10 +10,34 @@
     - devnullvoid@aur
   licenses:
     - MIT
+- repo: aur
+  srcname: pvetui
+  binname: pvetui
+  visiblename: pvetui
+  version: 1.4.7
+  origversion: 1.4.7-1
+  status: newest
+  summary: A terminal user interface (TUI) for Proxmox VE
+  maintainers:
+    - barbuk@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: pvetui-bin
+  binname: pvetui-bin
+  visiblename: pvetui-bin
+  version: 1.4.7
+  origversion: 1.4.7-1
+  status: newest
+  summary: A terminal user interface (TUI) for Proxmox VE
+  maintainers:
+    - devnullvoid@aur
+  licenses:
+    - MIT
 - repo: homebrew
   srcname: pvetui
   visiblename: pvetui
-  version: 1.4.5
+  version: 1.4.7
   origversion: null
   status: newest
   summary: Terminal UI for Proxmox VE
@@ -73,7 +73,7 @@
 - repo: nix_unstable
   srcname: pvetui
   visiblename: pvetui
-  version: 1.4.5
+  version: 1.4.7
   origversion: null
   status: newest
   summary: Terminal UI for Proxmox Virtual Environment
@@ -90,10 +90,46 @@
     - pvetui-debugsource
   visiblename: pvetui
   version: 1.4.3
-  origversion: 1.4.3-1.1
+  origversion: 1.4.3-1.2
   status: outdated
   summary: Terminal UI for Proxmox VE
   licenses:
     - MIT
   categories:
     - Unspecified
+- repo: vaur
+  srcname: pvetui
+  binname: pvetui
+  visiblename: pvetui
+  version: 1.4.7
+  origversion: 1.4.7-1
+  status: newest
+  summary: A terminal user interface (TUI) for Proxmox VE
+  maintainers:
+    - barbuk@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: pvetui-bin
+  binname: pvetui-bin
+  visiblename: pvetui-bin
+  version: 1.4.7
+  origversion: 1.4.7-1
+  status: newest
+  summary: A terminal user interface (TUI) for Proxmox VE
+  maintainers:
+    - devnullvoid@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: pvetui-git
+  binname: pvetui-git
+  visiblename: pvetui-git
+  version: v1.0.9.r1.g12f0839
+  origversion: v1.0.9.r1.g12f0839-2
+  status: rolling
+  summary: A terminal user interface (TUI) for Proxmox VE
+  maintainers:
+    - devnullvoid@aur
+  licenses:
+    - MIT
