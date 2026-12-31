@@ -42,18 +42,18 @@ Total: **82,687** lines of code across **412** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 115 · **Open PRs**: 3 · **Closed issues**: 32 · **Open issues**: 2 · **Commits**: 1335
+- **Releases**: 50 · **Merged PRs**: 118 · **Open PRs**: 0 · **Closed issues**: 32 · **Open issues**: 2 · **Commits**: 1335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 5 | 3 | 0 | 0 | 36 |
-| last60d | 2026-10-31 | 3 | 12 | 3 | 2 | 0 | 47 |
-| 90d | 2026-10-01 | 4 | 17 | 3 | 5 | 2 | 56 |
-| last180d | 2026-07-03 | 6 | 25 | 3 | 10 | 2 | 83 |
-| 360d | 2026-01-04 | 19 | 66 | 3 | 17 | 2 | 368 |
-| last720d | 2025-01-09 | 50 | 115 | 3 | 32 | 2 | 1335 |
+| 30d | 2026-12-01 | 2 | 8 | 0 | 0 | 0 | 36 |
+| last60d | 2026-11-01 | 3 | 15 | 0 | 2 | 0 | 47 |
+| 90d | 2026-10-02 | 4 | 20 | 0 | 5 | 2 | 56 |
+| last180d | 2026-07-04 | 5 | 28 | 0 | 10 | 2 | 83 |
+| 360d | 2026-01-05 | 19 | 69 | 0 | 17 | 2 | 368 |
+| last720d | 2025-01-10 | 50 | 118 | 0 | 32 | 2 | 1335 |
 
 ## Release assets
 
@@ -83,6 +83,16 @@ Total: **82,687** lines of code across **412** files in the top 5 languages.
 | [pvetui_1.4.7_windows_amd64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_amd64.zip) | 17.9 MiB | `native/win/x64` |
 | [pvetui_1.4.7_windows_arm64.zip](https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_windows_arm64.zip) | 15.9 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/pvetui). **6** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.4.7` | ✅ latest |
+| Nix unstable | `1.4.7` | ✅ latest |
+| openSUSE Tumbleweed | `1.4.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pvetui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pvetui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +102,4 @@ Install metadata for pvetui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:34:27Z._
